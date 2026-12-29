@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sistem Pakar Teknologi &amp; Otomotif</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Barlow+Semi+Condensed:wght@700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1>Sistem Pakar Identifikasi Teknologi &amp; Otomotif</h1>
+  <p>Centang gejala yang Anda alami. Mesin inferensi forward chaining akan menelusuri aturan sampai menemukan kemungkinan kerusakan.</p>
+</header>
+<main>
+  <section>
+    <h2>Pilih perangkat</h2>
+    <div id="kategori" class="tabs"></div>
+    <h2>Gejala yang dialami</h2>
+    <div id="gejala"></div>
+    <button id="proses" class="utama">Diagnosa</button>
+    <button id="reset">Hapus pilihan</button>
+  </section>
+  <section id="hasil" aria-live="polite"></section>
+</main>
+<details>
+  <summary>Lihat basis aturan</summary>
+  <div id="aturan"></div>
+</details>
+<footer>Hasil bersifat perkiraan awal. Untuk kepastian, periksakan ke teknisi atau bengkel.</footer>
+<script src="js/knowledge-base.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
